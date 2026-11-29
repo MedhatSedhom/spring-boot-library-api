@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: spring-boot-library-api
+  datasource:
+    url: ${DB_URL:jdbc:h2:mem:library;DB_CLOSE_DELAY=-1}
+    username: ${DB_USER:sa}
+    password: ${DB_PASSWORD:}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
